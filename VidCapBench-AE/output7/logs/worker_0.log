@@ -1,0 +1,2 @@
+2026-04-15 16:19:39,290 - [INFO] - Worker 0 started on GPU 0, PID: 328071
+2026-04-15 16:19:39,290 - [INFO] - Using device: cuda:0
